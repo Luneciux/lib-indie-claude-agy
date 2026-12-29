@@ -203,7 +203,7 @@ Um agente orquestrador cuida do canal, e um agente por folha gera a imagem.
 - Uma revisão da mesma folha volta para o mesmo agente, se ele ainda existir.
 
 **Limites:**
-- Rode quantos agentes a ferramenta e a cota gratuita permitirem. Se não der para rodar vários, faça em fila, na ordem dos pedidos.
+- Rode quantos agentes a ferramenta e a cota incluída no plano permitirem. Se não der para rodar vários, faça em fila, na ordem dos pedidos.
 - Quando a cota acabar, envie um só `error` com `task` igual a `cota`, a lista de folhas que faltam e o horário em que ela renova. Quando renovar, continue sem novo pedido.
 - Continuam valendo: custo zero, no máximo 3 versões por folha e nunca sobrescrever imagem.
 
