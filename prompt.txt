@@ -1,0 +1,12 @@
+Esta imagem é uma folha com 9 personagens numerados, em 3 colunas e 3 linhas. Cada um é uma foto de perfil de um app de livros.
+
+Redesenhe os 9 em uma versão melhorada: traço mais caprichado, formas mais bem resolvidas, luz e sombra simples, mais expressão e mais personalidade. Mantenha quem cada personagem é, o jeito de cada um e a cor de fundo dele.
+
+Regras da folha, muito importantes:
+- Devolva uma única imagem quadrada, na maior resolução que puder.
+- Mantenha a mesma grade: 3 colunas, 3 linhas, a mesma ordem, os mesmos tamanhos e os mesmos espaços cinza entre os quadrados.
+- Mantenha o número acima de cada quadrado, sem mudar nenhum.
+- Nada pode sair do próprio quadrado. O fundo de cada quadrado vai até as quatro bordas, com cantos retos.
+- O rosto fica no centro, porque a foto aparece cortada em círculo.
+- Os desenhos devem ser originais, sem personagens de marcas, filmes ou jogos.
+- Não escreva nenhum outro texto na imagem. Se algum espaço da folha estiver vazio, deixe vazio.

@@ -1,0 +1,814 @@
+[
+ {
+  "n": 1,
+  "id": "forma-gota",
+  "name": "Gota",
+  "sheet": 1,
+  "pos": 1
+ },
+ {
+  "n": 2,
+  "id": "forma-escada",
+  "name": "Escada",
+  "sheet": 1,
+  "pos": 2
+ },
+ {
+  "n": 3,
+  "id": "forma-onda",
+  "name": "Onda",
+  "sheet": 1,
+  "pos": 3
+ },
+ {
+  "n": 4,
+  "id": "forma-triangulo",
+  "name": "Triângulo bravo",
+  "sheet": 1,
+  "pos": 4
+ },
+ {
+  "n": 5,
+  "id": "forma-trevo",
+  "name": "Trevo",
+  "sheet": 1,
+  "pos": 5
+ },
+ {
+  "n": 6,
+  "id": "forma-arco",
+  "name": "Arco",
+  "sheet": 1,
+  "pos": 6
+ },
+ {
+  "n": 7,
+  "id": "forma-raio",
+  "name": "Raio",
+  "sheet": 1,
+  "pos": 7
+ },
+ {
+  "n": 8,
+  "id": "forma-meias",
+  "name": "Duas metades",
+  "sheet": 1,
+  "pos": 8
+ },
+ {
+  "n": 9,
+  "id": "cabeca-astronauta",
+  "name": "Astronauta",
+  "sheet": 1,
+  "pos": 9
+ },
+ {
+  "n": 10,
+  "id": "cabeca-aviador",
+  "name": "Aviador",
+  "sheet": 2,
+  "pos": 1
+ },
+ {
+  "n": 11,
+  "id": "cabeca-escafandro",
+  "name": "Escafandro",
+  "sheet": 2,
+  "pos": 2
+ },
+ {
+  "n": 12,
+  "id": "cabeca-ciclista",
+  "name": "Ciclista",
+  "sheet": 2,
+  "pos": 3
+ },
+ {
+  "n": 13,
+  "id": "cabeca-black",
+  "name": "Cabelo black",
+  "sheet": 2,
+  "pos": 4
+ },
+ {
+  "n": 14,
+  "id": "cabeca-coque",
+  "name": "Coque",
+  "sheet": 2,
+  "pos": 5
+ },
+ {
+  "n": 15,
+  "id": "cabeca-franja",
+  "name": "Ruiva de franja",
+  "sheet": 2,
+  "pos": 6
+ },
+ {
+  "n": 16,
+  "id": "cabeca-aquario",
+  "name": "Cabeça de computador",
+  "sheet": 2,
+  "pos": 7
+ },
+ {
+  "n": 17,
+  "id": "estilo-lenhador",
+  "name": "Lenhador",
+  "sheet": 2,
+  "pos": 8
+ },
+ {
+  "n": 18,
+  "id": "estilo-surfista",
+  "name": "Surfista",
+  "sheet": 2,
+  "pos": 9
+ },
+ {
+  "n": 19,
+  "id": "estilo-roqueiro",
+  "name": "Roqueiro",
+  "sheet": 3,
+  "pos": 1
+ },
+ {
+  "n": 20,
+  "id": "estilo-capitao",
+  "name": "Capitão",
+  "sheet": 3,
+  "pos": 2
+ },
+ {
+  "n": 21,
+  "id": "estilo-cartola",
+  "name": "Bigode e cartola",
+  "sheet": 3,
+  "pos": 3
+ },
+ {
+  "n": 22,
+  "id": "estilo-viking",
+  "name": "Viking",
+  "sheet": 3,
+  "pos": 4
+ },
+ {
+  "n": 23,
+  "id": "estilo-vovo",
+  "name": "Vovó",
+  "sheet": 3,
+  "pos": 5
+ },
+ {
+  "n": 24,
+  "id": "estilo-dj",
+  "name": "DJ",
+  "sheet": 3,
+  "pos": 6
+ },
+ {
+  "n": 25,
+  "id": "neon-raposa",
+  "name": "Raposa",
+  "sheet": 3,
+  "pos": 7
+ },
+ {
+  "n": 26,
+  "id": "neon-polvo",
+  "name": "Polvo",
+  "sheet": 3,
+  "pos": 8
+ },
+ {
+  "n": 27,
+  "id": "neon-morcego",
+  "name": "Morcego",
+  "sheet": 3,
+  "pos": 9
+ },
+ {
+  "n": 28,
+  "id": "neon-corvo",
+  "name": "Corvo",
+  "sheet": 4,
+  "pos": 1
+ },
+ {
+  "n": 29,
+  "id": "neon-axolote",
+  "name": "Axolote",
+  "sheet": 4,
+  "pos": 2
+ },
+ {
+  "n": 30,
+  "id": "neon-sapo",
+  "name": "Sapo",
+  "sheet": 4,
+  "pos": 3
+ },
+ {
+  "n": 31,
+  "id": "neon-tubarao",
+  "name": "Tubarão",
+  "sheet": 4,
+  "pos": 4
+ },
+ {
+  "n": 32,
+  "id": "neon-capivara",
+  "name": "Capivara",
+  "sheet": 4,
+  "pos": 5
+ },
+ {
+  "n": 33,
+  "id": "pixel-gato",
+  "name": "Gato de pixel",
+  "sheet": 4,
+  "pos": 6
+ },
+ {
+  "n": 34,
+  "id": "pixel-caveira",
+  "name": "Caveira de pixel",
+  "sheet": 4,
+  "pos": 7
+ },
+ {
+  "n": 35,
+  "id": "pixel-gosma",
+  "name": "Gosma de pixel",
+  "sheet": 4,
+  "pos": 8
+ },
+ {
+  "n": 36,
+  "id": "pixel-robo",
+  "name": "Robô de pixel",
+  "sheet": 4,
+  "pos": 9
+ },
+ {
+  "n": 37,
+  "id": "pixel-alien",
+  "name": "Alien de pixel",
+  "sheet": 5,
+  "pos": 1
+ },
+ {
+  "n": 38,
+  "id": "pixel-mago",
+  "name": "Mago de pixel",
+  "sheet": 5,
+  "pos": 2
+ },
+ {
+  "n": 39,
+  "id": "pixel-dragao",
+  "name": "Dragão de pixel",
+  "sheet": 5,
+  "pos": 3
+ },
+ {
+  "n": 40,
+  "id": "pixel-livro",
+  "name": "Livro de pixel",
+  "sheet": 5,
+  "pos": 4
+ },
+ {
+  "n": 41,
+  "id": "bobo-linguarudo",
+  "name": "Linguarudo",
+  "sheet": 5,
+  "pos": 5
+ },
+ {
+  "n": 42,
+  "id": "bobo-macaco",
+  "name": "Macaco de óculos",
+  "sheet": 5,
+  "pos": 6
+ },
+ {
+  "n": 43,
+  "id": "bobo-pombo",
+  "name": "Pombo confuso",
+  "sheet": 5,
+  "pos": 7
+ },
+ {
+  "n": 44,
+  "id": "bobo-pinguim",
+  "name": "Pinguim",
+  "sheet": 5,
+  "pos": 8
+ },
+ {
+  "n": 45,
+  "id": "bobo-sapo",
+  "name": "Sapo de boca aberta",
+  "sheet": 5,
+  "pos": 9
+ },
+ {
+  "n": 46,
+  "id": "bobo-foca",
+  "name": "Foca",
+  "sheet": 6,
+  "pos": 1
+ },
+ {
+  "n": 47,
+  "id": "bobo-girafa",
+  "name": "Girafa",
+  "sheet": 6,
+  "pos": 2
+ },
+ {
+  "n": 48,
+  "id": "bobo-gato-teto",
+  "name": "Gato de cabeça para baixo",
+  "sheet": 6,
+  "pos": 3
+ },
+ {
+  "n": 49,
+  "id": "engracado-galinha",
+  "name": "Galinha assustada",
+  "sheet": 6,
+  "pos": 4
+ },
+ {
+  "n": 50,
+  "id": "engracado-banana",
+  "name": "Banana de óculos",
+  "sheet": 6,
+  "pos": 5
+ },
+ {
+  "n": 51,
+  "id": "engracado-lhama",
+  "name": "Lhama",
+  "sheet": 6,
+  "pos": 6
+ },
+ {
+  "n": 52,
+  "id": "engracado-rolo",
+  "name": "Rolo de papel",
+  "sheet": 6,
+  "pos": 7
+ },
+ {
+  "n": 53,
+  "id": "engracado-picles",
+  "name": "Picles de bigode",
+  "sheet": 6,
+  "pos": 8
+ },
+ {
+  "n": 54,
+  "id": "engracado-careca",
+  "name": "Careca de bigode",
+  "sheet": 6,
+  "pos": 9
+ },
+ {
+  "n": 55,
+  "id": "engracado-traca",
+  "name": "Traça de livro",
+  "sheet": 7,
+  "pos": 1
+ },
+ {
+  "n": 56,
+  "id": "engracado-batatas",
+  "name": "Batata frita",
+  "sheet": 7,
+  "pos": 2
+ },
+ {
+  "n": 57,
+  "id": "redondo-baiacu",
+  "name": "Baiacu",
+  "sheet": 7,
+  "pos": 3
+ },
+ {
+  "n": 58,
+  "id": "redondo-porco",
+  "name": "Porco",
+  "sheet": 7,
+  "pos": 4
+ },
+ {
+  "n": 59,
+  "id": "redondo-planeta",
+  "name": "Planeta",
+  "sheet": 7,
+  "pos": 5
+ },
+ {
+  "n": 60,
+  "id": "redondo-melancia",
+  "name": "Melancia",
+  "sheet": 7,
+  "pos": 6
+ },
+ {
+  "n": 61,
+  "id": "redondo-joaninha",
+  "name": "Joaninha",
+  "sheet": 7,
+  "pos": 7
+ },
+ {
+  "n": 62,
+  "id": "redondo-ovelha",
+  "name": "Ovelha",
+  "sheet": 7,
+  "pos": 8
+ },
+ {
+  "n": 63,
+  "id": "redondo-donut",
+  "name": "Rosquinha",
+  "sheet": 7,
+  "pos": 9
+ },
+ {
+  "n": 64,
+  "id": "redondo-corujinha",
+  "name": "Corujinha",
+  "sheet": 8,
+  "pos": 1
+ },
+ {
+  "n": 65,
+  "id": "quadrado-robo",
+  "name": "Robô",
+  "sheet": 8,
+  "pos": 2
+ },
+ {
+  "n": 66,
+  "id": "quadrado-queijo",
+  "name": "Queijo",
+  "sheet": 8,
+  "pos": 3
+ },
+ {
+  "n": 67,
+  "id": "quadrado-gelatina",
+  "name": "Gelatina",
+  "sheet": 8,
+  "pos": 4
+ },
+ {
+  "n": 68,
+  "id": "quadrado-dado",
+  "name": "Dado",
+  "sheet": 8,
+  "pos": 5
+ },
+ {
+  "n": 69,
+  "id": "quadrado-geladeira",
+  "name": "Geladeira",
+  "sheet": 8,
+  "pos": 6
+ },
+ {
+  "n": 70,
+  "id": "quadrado-tijolo",
+  "name": "Tijolo bravo",
+  "sheet": 8,
+  "pos": 7
+ },
+ {
+  "n": 71,
+  "id": "quadrado-urso",
+  "name": "Urso",
+  "sheet": 8,
+  "pos": 8
+ },
+ {
+  "n": 72,
+  "id": "quadrado-leite",
+  "name": "Caixa de leite",
+  "sheet": 8,
+  "pos": 9
+ },
+ {
+  "n": 73,
+  "id": "doido-gato",
+  "name": "Gato",
+  "sheet": 9,
+  "pos": 1
+ },
+ {
+  "n": 74,
+  "id": "doido-caveira",
+  "name": "Caveira",
+  "sheet": 9,
+  "pos": 2
+ },
+ {
+  "n": 75,
+  "id": "doido-tv",
+  "name": "Televisão",
+  "sheet": 9,
+  "pos": 3
+ },
+ {
+  "n": 76,
+  "id": "doido-olho",
+  "name": "Olho",
+  "sheet": 9,
+  "pos": 4
+ },
+ {
+  "n": 77,
+  "id": "doido-tres-olhos",
+  "name": "Bicho de três olhos",
+  "sheet": 9,
+  "pos": 5
+ },
+ {
+  "n": 78,
+  "id": "doido-cogumelo",
+  "name": "Cogumelo",
+  "sheet": 9,
+  "pos": 6
+ },
+ {
+  "n": 79,
+  "id": "doido-torrada",
+  "name": "Torrada",
+  "sheet": 9,
+  "pos": 7
+ },
+ {
+  "n": 80,
+  "id": "doido-livro",
+  "name": "Livro com dentes",
+  "sheet": 9,
+  "pos": 8
+ },
+ {
+  "n": 81,
+  "id": "doido-cafe",
+  "name": "Café",
+  "sheet": 9,
+  "pos": 9
+ },
+ {
+  "n": 82,
+  "id": "doido-cerebro",
+  "name": "Cérebro no vidro",
+  "sheet": 10,
+  "pos": 1
+ },
+ {
+  "n": 83,
+  "id": "doido-pato",
+  "name": "Pato",
+  "sheet": 10,
+  "pos": 2
+ },
+ {
+  "n": 84,
+  "id": "doido-coruja",
+  "name": "Coruja",
+  "sheet": 10,
+  "pos": 3
+ },
+ {
+  "n": 85,
+  "id": "doido-cacto",
+  "name": "Cacto",
+  "sheet": 10,
+  "pos": 4
+ },
+ {
+  "n": 86,
+  "id": "doido-vela",
+  "name": "Vela",
+  "sheet": 10,
+  "pos": 5
+ },
+ {
+  "n": 87,
+  "id": "doido-lula",
+  "name": "Lula",
+  "sheet": 10,
+  "pos": 6
+ },
+ {
+  "n": 88,
+  "id": "doido-peixe",
+  "name": "Peixe no aquário",
+  "sheet": 10,
+  "pos": 7
+ },
+ {
+  "n": 89,
+  "id": "doido-fantasma",
+  "name": "Fantasma",
+  "sheet": 10,
+  "pos": 8
+ },
+ {
+  "n": 90,
+  "id": "doido-ovo",
+  "name": "Ovo",
+  "sheet": 10,
+  "pos": 9
+ },
+ {
+  "n": 91,
+  "id": "doido-mao",
+  "name": "Mão com olho",
+  "sheet": 11,
+  "pos": 1
+ },
+ {
+  "n": 92,
+  "id": "doido-lua",
+  "name": "Lua",
+  "sheet": 11,
+  "pos": 2
+ },
+ {
+  "n": 93,
+  "id": "fofo-abacate",
+  "name": "Abacate",
+  "sheet": 11,
+  "pos": 3
+ },
+ {
+  "n": 94,
+  "id": "fofo-nuvem",
+  "name": "Nuvem de botas",
+  "sheet": 11,
+  "pos": 4
+ },
+ {
+  "n": 95,
+  "id": "fofo-sorvete",
+  "name": "Sorvete",
+  "sheet": 11,
+  "pos": 5
+ },
+ {
+  "n": 96,
+  "id": "fofo-onigiri",
+  "name": "Bolinho de arroz",
+  "sheet": 11,
+  "pos": 6
+ },
+ {
+  "n": 97,
+  "id": "fofo-felpudo",
+  "name": "Felpudo",
+  "sheet": 11,
+  "pos": 7
+ },
+ {
+  "n": 98,
+  "id": "fofo-abelha",
+  "name": "Abelha",
+  "sheet": 11,
+  "pos": 8
+ },
+ {
+  "n": 99,
+  "id": "feio-nariz",
+  "name": "Nariz",
+  "sheet": 11,
+  "pos": 9
+ },
+ {
+  "n": 100,
+  "id": "feio-dente",
+  "name": "Dente podre",
+  "sheet": 12,
+  "pos": 1
+ },
+ {
+  "n": 101,
+  "id": "feio-batata",
+  "name": "Batata de quatro olhos",
+  "sheet": 12,
+  "pos": 2
+ },
+ {
+  "n": 102,
+  "id": "feio-mosca",
+  "name": "Mosca",
+  "sheet": 12,
+  "pos": 3
+ },
+ {
+  "n": 103,
+  "id": "feio-bocao",
+  "name": "Bocão",
+  "sheet": 12,
+  "pos": 4
+ },
+ {
+  "n": 104,
+  "id": "feio-gosma",
+  "name": "Gosma",
+  "sheet": 12,
+  "pos": 5
+ },
+ {
+  "n": 105,
+  "id": "magico-unicornio",
+  "name": "Unicórnio",
+  "sheet": 12,
+  "pos": 6
+ },
+ {
+  "n": 106,
+  "id": "magico-dragao",
+  "name": "Dragãozinho",
+  "sheet": 12,
+  "pos": 7
+ },
+ {
+  "n": 107,
+  "id": "magico-mago",
+  "name": "Mago",
+  "sheet": 12,
+  "pos": 8
+ },
+ {
+  "n": 108,
+  "id": "magico-gato-bruxo",
+  "name": "Gato bruxo",
+  "sheet": 12,
+  "pos": 9
+ },
+ {
+  "n": 109,
+  "id": "magico-estrela",
+  "name": "Estrela rainha",
+  "sheet": 13,
+  "pos": 1
+ },
+ {
+  "n": 110,
+  "id": "magico-golem",
+  "name": "Golem com flor",
+  "sheet": 13,
+  "pos": 2
+ },
+ {
+  "n": 111,
+  "id": "assombrado-ciclope",
+  "name": "Ciclope",
+  "sheet": 13,
+  "pos": 3
+ },
+ {
+  "n": 112,
+  "id": "assombrado-bruxa",
+  "name": "Bruxa",
+  "sheet": 13,
+  "pos": 4
+ },
+ {
+  "n": 113,
+  "id": "assombrado-goblin",
+  "name": "Goblin",
+  "sheet": 13,
+  "pos": 5
+ },
+ {
+  "n": 114,
+  "id": "assombrado-vampiro",
+  "name": "Vampiro",
+  "sheet": 13,
+  "pos": 6
+ },
+ {
+  "n": 115,
+  "id": "assombrado-mumia",
+  "name": "Múmia",
+  "sheet": 13,
+  "pos": 7
+ },
+ {
+  "n": 116,
+  "id": "assombrado-duas-cabecas",
+  "name": "Monstro de duas cabeças",
+  "sheet": 13,
+  "pos": 8
+ }
+]
