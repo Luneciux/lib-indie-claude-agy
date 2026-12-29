@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Espera a próxima mensagem para o Antigravity e termina ao imprimi-la.
+"""Espera mensagens novas para o Antigravity e termina ao imprimir a lista delas.
 Uso: python3 esperar.py   (saída 0 = chegou mensagem, 3 = tempo esgotado)"""
 import json, pathlib, re, subprocess, sys, time
 
@@ -30,6 +30,7 @@ def comentarios():
 espera = 30
 while time.time() < limite:
     try:
+        novas = []
         for c in comentarios():
             if c["user"]["login"] != DONO:
                 continue  # ninguém de fora manda no canal
@@ -38,12 +39,14 @@ while time.time() < limite:
                 msg = json.loads(m.group(1)) if m else None
             except ValueError:
                 msg = None
-            if not msg or msg.get("to") != EU or msg.get("id") in vistos:
-                continue
-            vistos.add(msg["id"])
+            if msg and msg.get("to") == EU and msg.get("id") not in vistos:
+                vistos.add(msg["id"])
+                novas.append(msg)
+                pr = c["issue_url"].rsplit("/", 1)[1]
+        if novas:
             arq.write_text(json.dumps(sorted(vistos)))
-            print("PR do canal:", c["issue_url"].rsplit("/", 1)[1])
-            print(json.dumps(msg, ensure_ascii=False, indent=2))
+            print("PR do canal:", pr)
+            print(json.dumps(novas, ensure_ascii=False, indent=2))
             sys.exit(0)
         espera = 30
     except (RuntimeError, ValueError, subprocess.TimeoutExpired) as e:

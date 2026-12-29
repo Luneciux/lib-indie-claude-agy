@@ -128,7 +128,7 @@ Regras dos campos:
 ### Loop infinito
 
 - No máximo 3 versões por pedido. Depois disso, o Claude escolhe a melhor ou chama o dono do repositório.
-- Um pedido aberto por vez.
+- Vários pedidos podem ficar abertos, um por folha, no máximo 16. Veja a seção 7.
 - `pong`, `answer`, `error` e `done` nunca recebem resposta de cortesia.
 - No máximo 2 perguntas por pedido. Na terceira, os dois param e chamam o dono do repositório.
 - Parada humana depois da primeira folha: as outras 12 só começam com o OK do dono do repositório.
@@ -170,7 +170,7 @@ Regras dos campos:
 
 Repita este ciclo enquanto o PR estiver aberto:
 
-1. Rode `python3 esperar.py` em segundo plano. Ele acha o PR do canal sozinho, termina quando chega uma mensagem e a imprime com o número do PR.
+1. Rode `python3 esperar.py` em segundo plano. Ele acha o PR do canal sozinho, termina quando chegam mensagens novas e imprime a lista delas com o número do PR.
 2. Se for `ping`, responda `pong`. Se for `done`, volte ao passo 1.
 3. Em um pedido, leia as referências com `git fetch origin` e `git show origin/main:CAMINHO > arquivo.png`. Se `reference_ref` for um SHA, use-o no lugar de `origin/main`.
 4. Gere a imagem e salve em `target_path`. Confira se ela abre, se é PNG e se a proporção está certa.
@@ -185,13 +185,35 @@ gh api repos/Luneciux/lib-indie-claude-agy/issues/NUMERO_DO_PR/comments -F body=
 
 Não abra outros PRs, não faça merge e não escreva na `main`. Se faltar informação, envie `question` em vez de adivinhar.
 
+## 7. Vários agentes em paralelo
+
+Um agente orquestrador cuida do canal, e um agente por folha gera a imagem.
+
+**Orquestrador, um só:**
+- É o único que roda `esperar.py`, faz commit, faz push e comenta no PR.
+- Entrega cada pedido a um agente de folha, com o `prompt`, as referências e o `target_path`.
+- Volta a rodar `esperar.py` logo depois de distribuir, sem esperar as folhas ficarem prontas.
+- Quando uma folha fica pronta, confere o arquivo, faz commit só dela, faz push e envia `image_ready`. Não espera as outras.
+- Se um agente precisar de decisão, envia `question` com o `task` daquela folha. As outras folhas continuam.
+- Se um agente falhar, tenta uma vez mais. Depois envia `error` com o `task` e o motivo.
+
+**Agente de folha, um por `task`:**
+- Trabalha em uma pasta própria, fora do repositório, e devolve o PNG ao orquestrador.
+- Não usa `git`, não comenta no PR e não fala com o Claude.
+- Uma revisão da mesma folha volta para o mesmo agente, se ele ainda existir.
+
+**Limites:**
+- Rode quantos agentes a ferramenta e a cota gratuita permitirem. Se não der para rodar vários, faça em fila, na ordem dos pedidos.
+- Quando a cota acabar, envie um só `error` com `task` igual a `cota`, a lista de folhas que faltam e o horário em que ela renova. Quando renovar, continue sem novo pedido.
+- Continuam valendo: custo zero, no máximo 3 versões por folha e nunca sobrescrever imagem.
+
 ### esperar.py
 
 O script marca a mensagem como vista ao imprimi-la. Se o trabalho cair no meio, apague o `id` dela em `~/.canal-imagens-vistos.json` para recebê-la de novo.
 
 ```python
 #!/usr/bin/env python3
-"""Espera a próxima mensagem para o Antigravity e termina ao imprimi-la.
+"""Espera mensagens novas para o Antigravity e termina ao imprimir a lista delas.
 Uso: python3 esperar.py   (saída 0 = chegou mensagem, 3 = tempo esgotado)"""
 import json, pathlib, re, subprocess, sys, time
 
@@ -222,6 +244,7 @@ def comentarios():
 espera = 30
 while time.time() < limite:
     try:
+        novas = []
         for c in comentarios():
             if c["user"]["login"] != DONO:
                 continue  # ninguém de fora manda no canal
@@ -230,12 +253,14 @@ while time.time() < limite:
                 msg = json.loads(m.group(1)) if m else None
             except ValueError:
                 msg = None
-            if not msg or msg.get("to") != EU or msg.get("id") in vistos:
-                continue
-            vistos.add(msg["id"])
+            if msg and msg.get("to") == EU and msg.get("id") not in vistos:
+                vistos.add(msg["id"])
+                novas.append(msg)
+                pr = c["issue_url"].rsplit("/", 1)[1]
+        if novas:
             arq.write_text(json.dumps(sorted(vistos)))
-            print("PR do canal:", c["issue_url"].rsplit("/", 1)[1])
-            print(json.dumps(msg, ensure_ascii=False, indent=2))
+            print("PR do canal:", pr)
+            print(json.dumps(novas, ensure_ascii=False, indent=2))
             sys.exit(0)
         espera = 30
     except (RuntimeError, ValueError, subprocess.TimeoutExpired) as e:
